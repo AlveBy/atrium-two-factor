@@ -112,7 +112,7 @@ final class ProviderTest extends TestCase
 
         $this->assertSame([
             ['label' => 'Pages'],
-            ['label' => 'atrium-2fa::two-factor.menu.title', 'icon' => 'shield', 'children' => [
+            ['label' => 'atrium-2fa::two-factor.menu.title', 'icon' => 'lock', 'children' => [
                 ['label' => 'atrium-2fa::two-factor.menu.security', 'route' => 'admin.two-factor.security', 'icon' => 'shield'],
                 ['label' => 'atrium-2fa::two-factor.menu.log', 'route' => 'admin.two-factor.log', 'icon' => 'shield'],
                 ['label' => 'atrium-2fa::two-factor.menu.people', 'route' => 'admin.two-factor.users', 'icon' => 'users'],

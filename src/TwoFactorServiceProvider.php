@@ -181,7 +181,7 @@ final class TwoFactorServiceProvider extends ServiceProvider
                 $children[] = ['label' => 'atrium-2fa::two-factor.menu.people', 'route' => 'admin.two-factor.users', 'icon' => 'users'];
             }
 
-            $menu[] = ['label' => 'atrium-2fa::two-factor.menu.title', 'icon' => 'shield', 'children' => $children];
+            $menu[] = ['label' => 'atrium-2fa::two-factor.menu.title', 'icon' => 'lock', 'children' => $children];
 
             return $menu;
         });
