@@ -21,7 +21,7 @@
         (function () {
             var root = document.documentElement;
             if (root.dataset.themeChoice === 'system' && window.matchMedia) {
-                root.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'graphite';
+                root.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day';
             }
         })();
     </script>
